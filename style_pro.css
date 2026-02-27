@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+
+    background-image: url('fondo\ repetitivo\ de\ .png');
+    background-repeat: repeat;
+    background-size: auto;
+
+}
+
+header{
+    background: rgb(58, 102, 58);
+    width: 100%;
+    clear: both;
+    content: '';
+    display: table;
+
+}
+
+.menu{
+    width: 800px;
+    margin: 0;
+}
+
+.izquierda_enlaces  {
+    display: flex;
+    flex-direction: row;    /* Los elementos se alinean en fila */
+    gap: 30px;
+    list-style: none;       /* Quita la numeración*/
+    padding: 0;
+    margin: 0;
+
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    }
+
+    .cuadro {
+    width: 1000px;
+    min-height: 200px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 2px solid #333;
+    border-radius: 10px;
+      background-color: rgb(113, 202, 147); /* Fondo por defecto */
+    overflow: auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Ejemplo de cuadro con imagen de fondo */
+    .cuadro-imagen {
+    background-image: url('fondo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+      color: rgb(199, 87, 87); /* Para que el texto se vea sobre la imagen */
+    }
+
+
+
+
+.logo{
+    width: 1338px;
+    height: 400px;
+    float: left;
+    padding: 8px;
+}
+
+.segundo{
+    width: 200px;
+    height: 100px;
+    float: left;
+    padding: 8px;
+}
+
+nav{
+    float: right;
+
+}
+
+nav ul li {
+    list-style: none;
+    margin-left: 75px;
+    padding: 25px 0;
+    float: left;
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color:rgb(20, 25, 48);
+    font-weight: bold;
+}
+
+
+nav ul li a::before {
+    display:flow-root;
+    content: '' ;
+    width: 0%;
+    background:rgb(36, 151, 142);
+    height: 5px;
+    top: 0;
+    position:absolute ;
+    transition: width 0.2s;
+}
+
+
+nav ul li a:hover::before {
+    width: 100%;
+}
